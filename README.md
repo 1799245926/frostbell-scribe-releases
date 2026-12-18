@@ -1,2 +1,11 @@
-# frostbell-scribe-releases
-霜钟手绘 Windows 安装包、签名更新和版本说明
+# 霜钟手绘 · Windows x64
+
+[下载最新安装包](https://github.com/1799245926/frostbell-scribe-releases/releases/latest)
+
+在发行页的 Assets 中选择以 Setup.exe 结尾的文件。安装前请保存工程，退出霜钟手绘和使用同一程序的 MCP 服务。
+
+从 0.7.0 起，安装版启动时和运行期间每六小时检查更新。默认发现新版本时会提示。要自动下载，请在「帮助」里勾选「自动下载更新并在退出时安装」。请正常退出程序完成安装，有进程仍占用程序时可稍后重试。便携版和开发版请手动更新。
+
+客户端会验证 update.json 的 Ed25519 签名及安装包的大小和 SHA-256。首次手动下载可对照 SHA256SUMS.txt 检查文件。更新清单签名与 Windows 代码签名不同，Windows 可能提示未知发布者。
+
+本仓库只提供发行文件与说明。
